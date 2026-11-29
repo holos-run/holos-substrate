@@ -1,5 +1,16 @@
 # Holos Substrate
 
+> [!WARNING]
+> **Deprecated and archived.** This repository is no longer maintained and is read-only.
+> Its services now live in public repositories of their own:
+>
+> - **holos-controller**: [holos-run/controller](https://github.com/holos-run/controller) (module `go.holos.run/controller`, image `ghcr.io/holos-run/holos-controller`)
+> - **holos-authenticator**: [holos-run/authenticator](https://github.com/holos-run/authenticator) (module `go.holos.run/authenticator`, image `ghcr.io/holos-run/holos-authenticator`)
+> - **The platform**: [holos-run/distro](https://github.com/holos-run/distro), which renders and pins both for every cluster
+>
+> Open issues and pull requests against those repositories, not this one.
+
+
 The substrate building blocks for the [holos](https://holos.run/) open
 source platform, implemented as Kubernetes custom resources:
 
